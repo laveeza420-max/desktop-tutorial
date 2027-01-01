@@ -1,16 +1,131 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Page Title</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMORA | Creative Digital Studio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F8F5F0;
+            color: #252525;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #ddd5cc;
+        }
+
+        .logo {
+            color: #B58B72;
+            font-size: 27px;
+            letter-spacing: 3px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #252525;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #B58B72;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 130px 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin: 20px 0;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 35px;
+            background: #B58B72;
+            color: white;
+            text-decoration: none;
+        }
+
+        .services {
+            text-align: center;
+            padding: 70px 20px;
+            background: #EEE7DE;
+        }
+
+        .services h2 {
+            margin-bottom: 25px;
+        }
+
+        .service-list {
+            line-height: 2.5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
 </head>
+
 <body>
 
-<h1>My First Heading</h1>
-<p>My first paragraph.</p>
+<header>
+    <h2 class="logo">LUMORA.</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p>WELCOME TO LUMORA</p>
+
+    <h1>We Create Ideas<br>That Inspire.</h1>
+
+    <p>
+        We are a creative digital studio helping brands
+        build meaningful identities and beautiful experiences.
+    </p>
+
+    <a href="about.html" class="btn">Discover More</a>
+</section>
+
+<section class="services">
+    <h2>Our Expertise</h2>
+
+    <div class="service-list">
+        <p>Creative Branding</p>
+        <p>Web Design</p>
+        <p>Digital Strategy</p>
+        <p>Creative Direction</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2027 LUMORA. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
-
-
-
